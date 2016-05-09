@@ -20,3 +20,23 @@ This page will show you how to set up the MySQL database and detail how the data
 3. Click the **Import** button at the top of the page.
 4. Browse to the **CoSSMunity.sql** and leave the settings as default unless you want to make advanced changes. Then press the **Go** button.
 5. The database should now be set up in phpMyAdmin.
+
+## Description of Database
+The household table contains the information around the household. It contains these fields:
+* household_id, which is the same unique identifier in the CoSSMic system/database.
+* username, which is the same username from the CoSSMic system which appears as the households public identifier on leaderboards and such.
+* email_hash, which is the MD5 hash of the email which is used to fetch the households Gravatar image for the leaderboards.
+* joined, which is the date when the household joined the CoSSMunity. It is used to check for achievements pertaining how long a household has been part of the CoSSMunity.
+* residents, which is the number of residents currently living in the household. Not in use, but the idea is to use this to better calculate scores.
+* house_type, which is the type of house a household is. Could be anything from Terraced house, Single-family detached home or Apartment. Not in use, but the idea is to use this to better calculate scores.
+* size, which is the size of the household in square meters. Not in use, but the idea is to use this to better calculate scores.
+* age, which is the age of the household in years. Not in use, but the idea is to use this to better calculate scores.
+* electric_heating, which is whether the household has electric heating or not. Not in use, but the idea is to use this to better calculate scores.
+* electric_car, which is how many electric cars the household has. Not in use, but the idea is to use this to better calculate scores.
+
+
+
+
+The score_type table contains the different score types in the CoSSMunity. It contains these fields
+
+![Enhanced Entity-Relationship Model](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/images/EER%20Model.png?token=AIZfcYpkPvArwcO8dA2Hra-c0Fk0fJI7ks5XOj9owA%3D%3D)
