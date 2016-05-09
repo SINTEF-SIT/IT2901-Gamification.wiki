@@ -1,8 +1,11 @@
 # MySQL Database
 This page will show you how to set up the MySQL database and detail how the database looks.
+
 ## How to set up the MySQL Database
 1. First set up the server (instructions can be found on [this page](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)).
 2. Then there are two ways you can set the server up either through MySQL Workbench or through importing the SQL script.
+
+***
 
 ### Setting up through MySQL Workbench
 1. Open the CoSSMunity.mwb file in MySQL Workbench.
@@ -13,6 +16,8 @@ This page will show you how to set up the MySQL database and detail how the data
 6. Make sure **Export MySQL Table Objects** is checked. Nothing else needs to be checked unless you want to make advanced changes. Click next to advance.
 7. Click next unless you want to make advanced changes to the generation script.
 8. MySQL Workbench should now have connected to the server and set the database up.
+
+***
 
 ### Setting up through MySQL CREATE Script through phpMyAdmin
 1. Open phpMyAdmin through the IP or URL, depending on which you are using.
@@ -34,9 +39,54 @@ The household table contains the information around the household. It contains t
 * electric_heating, which is whether the household has electric heating or not. Not in use, but the idea is to use this to better calculate scores.
 * electric_car, which is how many electric cars the household has. Not in use, but the idea is to use this to better calculate scores.
 
+***
 
+The score_type table contains the different score types in the CoSSMunity. It contains these fields:
+* score_type_id, which is the unique identifier for the score type. Currently the accepted values are 0-4, where 0 is Total Score, 1 is PV Score, 2 is Grid Score, 3 is Scheduling Score and 4 is Sharing Score
+* score_type_name, which is the name of the score type.
 
+Note: Total Score is the only score that is the households overall score over the entirety of the CoSSMunity meaning there is only one row per household, while the other four scores are on a monthly basis, with a new row being created each month.
 
-The score_type table contains the different score types in the CoSSMunity. It contains these fields
+***
 
+The household_scores table contains score values that a household has gained and which type of score it is and when they gained it. It contains these fields:
+* household_household_id, which is a foreign key to the household table and is part of the primary key for this table.
+* score_type_score_type_id, which is a foreign key to the score_type table and is part of the primary key for this table.
+* date, which is the date this score was added/updated/earned and is part of the primary key for this table.
+* value, which is the value of the score they earned.
+
+***
+
+The rank table contains the different ranks, requirements and the URL for the image for the rank in the CoSSMunity. It contains these fields:
+* rank_id, which is the unique identifier for the ranks.
+* rank_name, which is the name of the rank.
+* requirement, which is the score requirement to obtain the rank.
+* rank_image, which is the URL for the image of the rank.
+
+***
+
+The household_ranks table contains the ranks the household can and have obtained. It contains these fields:
+* household_household_id, which is a foreign key to the household table and is part of the primary key for this table.
+* rank_rank_id, which is a foreign key to the rank table and is part of the primary key for this table.
+* date_obtained, which is the date that the household obtained the rank. It is null if they haven't obtained the rank.
+
+***
+
+The achievement table contains the different achievements, their description and the URL for the image for the achievement in the CoSSMunity. It contains these fields:
+* achievement_id, which is the unique identifier for the achievements.
+* achievement_name, which is the name of the achievement.
+* description, which is a description of how an household can achieve the achievement.
+* achievement_image, which is the URL for the image of the achievement.
+
+***
+
+The household_achievements table contains the different achievements that a household can and has achieved. It contains these fields:
+* household_household_id, which is a foreign key to the household table and is part of the primary key for this table.
+* achievement_achievement_id, which is a foreign key to the achievement table and is part of the primary key for this table.
+* achieved, which is whether or not an household has achieved and achievement.
+* date_achieved, which is the date when the household achieved the achievement.
+
+***
+
+Enhanced Entity-Relationship Model of the database:
 ![Enhanced Entity-Relationship Model](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/images/EER%20Model.png?token=AIZfcYpkPvArwcO8dA2Hra-c0Fk0fJI7ks5XOj9owA%3D%3D)
