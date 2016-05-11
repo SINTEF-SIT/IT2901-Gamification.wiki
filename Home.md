@@ -1,4 +1,4 @@
-![CoSSMic Logo](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/Wiki%20Resources/CoSSMic%20Logo.png?token=AIZfcW7WOozc3N1GrsUWU_YmW1yFGm6Iks5XPHA2wA%3D%3D)
+![CoSSMic Logo](https://raw.githubusercontent.com/vegather/IT2901-Gamification/thomas/Wiki%20Resources/CoSSMic%20Logo.png?token=AIZfcYdvqepYwKlMGeNE4UQ23hswlAS8ks5XPHJGwA%3D%3D)
 
 ![SINTEF Logo](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/Wiki%20Resources/SINTEF%20logo.png?token=AIZfcVnEFnTF5euORa7J5VCl8rAXoNnaks5XPHBtwA%3D%3D)
 
