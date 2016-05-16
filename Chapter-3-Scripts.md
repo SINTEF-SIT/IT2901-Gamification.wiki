@@ -1,7 +1,14 @@
 # Chapter 3 - Scripts
 ## 3.1 setupHousehold.php
-This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. The script goes through these steps:
-1. 
+This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. It takes the parameters "household_id", "username" and "email_hash". The script goes through these steps:
+
+1. Creates connection to database
+2. Checks if parameters are set and sets them
+3. Checks username availability
+4. Inserts the household into the household table with the information provided in the parameters
+5. Retrieves the all achievements, then connects the household_id to the achievements, then sets the first achievements as achieved (it is an achievement for simply signing up to the CoSSMunity)
+6. Retrieves all the ranks, then connects the household_id to the ranks, then sets the first rank as obtained
+7. Creates the scores for the household with 0 score so that they can be represented on leaderboards
 
 ## 3.2 retrieveWidgetInformation.php
 
