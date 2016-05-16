@@ -1,4 +1,4 @@
-# Chapter 1 - MySQL Database
+# Chapter 2 - MySQL Database
 This page will show you how to set up the MySQL database and detail how the database looks.
 
 ## How to set up the MySQL Database
