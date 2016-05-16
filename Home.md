@@ -4,6 +4,8 @@
 
 ![NTNU Logo](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/Wiki%20Resources/NTNU%20logo.png?token=AIZfcTkLIPab9XKuKmaAzTK6jiORjWDzks5XPHCgwA%3D%3D)
 
+***
+
 ## Project Description
 The project was to build upon the Gamification aspect of the CoSSMic system. This was achieved by adding ranks, leaderboards and achievements to it. While a previous group had done some ground work into this, we had to change most the existing Gamification with our own implementation. Some parts of the project haven't been used, but are partly implemented to allow for a future expansion of the system.
 
@@ -23,7 +25,7 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 * Theriault, Vegard Solheim
 * Vilarinho, Thomas
 
-
+***
 
 ## License
 This Project is open source, and is licensed under the following license (which is based on Apache license 2).
