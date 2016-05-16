@@ -1,5 +1,5 @@
 # Chapter 2 - MySQL Database
-This page will show you how to set up the MySQL database and detail how the database looks.
+This page will show you how to set up the MySQL database and detail the contents of the database.
 
 ## 2.1 How to set up the MySQL Database
 1. First set up the server (see [**Chapter 1 - Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)).
