@@ -7,9 +7,9 @@
 ***
 
 ## Project Description
-The project was to build upon the Gamification aspect of the CoSSMic system. This was achieved by adding ranks, leaderboards and achievements to it. While a previous group had done some ground work into this, we had to change most the existing Gamification with our own implementation. Some parts of the project haven't been used, but are partly implemented to allow for a future expansion of the system.
+The project was to build upon the Gamification aspect of the CoSSMic system. This was achieved by adding ranks, leaderboards and achievements to it. While a previous group had done some ground work into this, we had to change most the existing gamification with our own implementation. Some parts of the project haven't been used, but are partly implemented to allow for a future expansion of the system.
 
-This implementation is based around Javascript, HTML and CSS clientside, while we used PHP and phpMyAdmin serverside.
+This implementation is based around Javascript, HTML and CSS clientside, while we used PHP, phpMyAdmin and MySQL serverside.
 
 ### Wiki Contents
 [**Chapter 1 - Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)
