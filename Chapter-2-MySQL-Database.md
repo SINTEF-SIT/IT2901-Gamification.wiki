@@ -7,7 +7,7 @@ This page will show you how to set up the MySQL database and detail how the data
 
 ***
 
-### Setting up through MySQL Workbench
+### 1. Setting up through MySQL Workbench
 1. Open the CoSSMunity.mwb file in MySQL Workbench.
 2. Open the **Database** menu in the top of MySQL Workbench.
 3. Click **Forward Engineer** (**Ctrl+G** also opens it).
@@ -19,7 +19,7 @@ This page will show you how to set up the MySQL database and detail how the data
 
 ***
 
-### Setting up through MySQL CREATE Script through phpMyAdmin
+### 2. Setting up through MySQL CREATE Script through phpMyAdmin
 1. Open phpMyAdmin through the IP or URL, depending on which you are using.
 2. Login with your user information.
 3. Click the **Import** button at the top of the page.
