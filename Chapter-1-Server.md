@@ -1,4 +1,4 @@
-# Setting up the Server
+# Chapter 1 - Server
 This page is meant to show you how to set up the server. This needs to be done before you can set up the MySQL database.
 ## How to set the server up
 1. 
