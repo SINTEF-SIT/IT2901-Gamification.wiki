@@ -10,7 +10,7 @@ The project was to build upon the Gamification aspect of the CoSSMic system. Thi
 This implementation is based around Javascript, HTML and CSS clientside, while we used PHP and phpMyAdmin serverside.
 
 ### Wiki Contents
-[**Chapter 1 - Setting up the Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)
+[**Chapter 1 - Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)
 
 [**Chapter 2 - MySQL Database**](https://github.com/vegather/IT2901-Gamification/wiki/MySQL-Database)
 
