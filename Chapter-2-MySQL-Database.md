@@ -2,7 +2,7 @@
 This page will show you how to set up the MySQL database and detail how the database looks.
 
 ## 2.1 How to set up the MySQL Database
-1. First set up the server (instructions can be found on [this page](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)).
+1. First set up the server (see [**Chapter 1 - Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)).
 2. Then there are two ways you can set the server up either through MySQL Workbench or through importing the SQL script.
 
 ### 2.1.1. Setting up through MySQL Workbench
