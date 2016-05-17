@@ -17,7 +17,9 @@ This is the script that is used to set the household up in the household table a
 This script retrieves the data that will go into the widget. It takes the parameter "household_id". It retrieves the percentage of progress of the household to the next rank, the id of the rank they are currently on and the leaderboard for the month they are in. It goes through these steps:
 
 1. Creates connection to database
-2. 
+2. Checks if parameter has been set and sets it
+3. Retrieves the percentage and current rank_id for the household
+4. 
 
 ## 3.3 retrieveTip.php
 
