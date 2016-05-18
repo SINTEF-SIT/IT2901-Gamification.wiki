@@ -4,7 +4,7 @@ This chapter will explain what the scripts do and the steps the go through. They
 ## 3.1 setupHousehold.php
 This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. For the household to be connected to the CoSSMunity, this script needs to be run once with the household information. It takes the parameters "household_id", "username" and "email_hash". The script goes through these steps:
 
-1. Creates connection to database
+1. Creates connection to the database
 2. Checks if parameters are set and sets them
 3. Checks username availability
 4. Inserts the household into the household table with the information provided in the parameters
@@ -16,18 +16,47 @@ This is the script that is used to set the household up in the household table a
 ## 3.2 retrieveWidgetInformation.php
 This script retrieves the data that will go into the widget. It takes the parameter "household_id". It retrieves the percentage of progress of the household to the next rank, the id of the rank they are currently on and the leaderboard for the month they are in. It goes through these steps:
 
-1. Creates connection to database
+1. Creates connection to the database
 2. Checks if parameter has been set and sets it
-3. Retrieves the percentage and current rank_id for the household
-4. 
+3. Retrieves the percentage and current rank_id for the household and puts it into the result array
+4. Retrieves the monthly leaderboard and puts it into the result array
+5. Encodes the result to JSONP and sends it to the household
+6. Widget information should now appear on the client
 
 ## 3.3 retrieveTip.php
+This script will retrieve a random tip from the tips array and return it to the expanded widget. It takes the parameter "household_id" even though it isn't used for anything in the script at this moment. It goes through these steps:
+
+1. Sets up the tips array
+2. Checks if parameter has been set and sets it
+3. Retrieves a random tip from the tips array
+4. Encode the retrieved tip to JSONP and sends it to the household
+5. Tip should now appear in the tip tab of the expanded widget
 
 ## 3.4 retrieveLeaderboards.php
+This script will retrieve the leaderboards from the database. It takes the parameters "household_id" and "leaderboard_mode", where leaderboard mode is either "total" or "timed", "start_date" and "end_date" which aren't used for total leaderboard mode, and respectively represent the time span of the leaderboard you want. It returns the leaderboard the household requested, if timed, monthly will retrieve 30 days from today, quarterly will retrieve 90 days from today and yearly will retrieve 365 days from today. Total will retrieve the total score of the households without a time span.
+
+1. Creates connection to the database
+2. Checks if parameters have been set and sets them
+3. Checks which leaderboard_mode has been requested
+4. If timed, checks that time span has been set
+5. Retrieves the leaderboard from the database
+6. Finds the index of the requesting household position in the leaderboard and adds it to the result array
+7. Removes household_id from the leaderboard array, as it isn't needed on the client
+8. Adds the leaderboard to the result array.
+9. Encodes the result to JSONP and sends it to the household
+10. Leaderboard should now appear on the client
 
 ## 3.5 retrieveHouseholdAchievements.php
+This script will retrieve the achievements for the household. It takes the parameter "household_id". It returns the achievements name, description, id and if it has been achieved by the household. It goes through these steps:
+
+1. Creates connection to the database
+2. Checks if parameter has been set and sets it
+3. Retrieves the achievements and if they have been achieved by the household from the database
+4. Encodes the result to JSONP and sends it to the household
+5. Achievements should now appear on the client
 
 ## 3.6 retrieveHouseholdRanks.php
+
 
 ## 3.7 updateHouseholdScores.php
 
