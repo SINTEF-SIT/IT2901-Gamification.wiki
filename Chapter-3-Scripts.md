@@ -19,9 +19,10 @@ This script retrieves the data that will go into the widget. It takes the parame
 1. Creates connection to the database
 2. Checks if parameter has been set and sets it
 3. Retrieves the percentage and current rank_id for the household and puts it into the result array
-4. Retrieves the monthly leaderboard and puts it into the result array
-5. Encodes the result to JSONP and sends it to the household
-6. Widget information should now appear on the client
+4. Retrieves the neighbourhood_id of the household for use to retrieve leaderboard
+5. Retrieves the monthly leaderboard and puts it into the result array
+6. Encodes the result to JSONP and sends it to the household
+7. Widget information should now appear on the client
 
 ## 3.3 retrieveTip.php
 This script will retrieve a random tip from the tips array and return it to the expanded widget. It takes the parameter "household_id" even though it isn't used for anything in the script at this moment. It goes through these steps:
@@ -39,12 +40,13 @@ This script will retrieve the leaderboards from the database. It takes the param
 2. Checks if parameters have been set and sets them
 3. Checks which leaderboard_mode has been requested
 4. If timed, checks that time span has been set
-5. Retrieves the leaderboard from the database
-6. Finds the index of the requesting household position in the leaderboard and adds it to the result array
-7. Removes household_id from the leaderboard array, as it isn't needed on the client
-8. Adds the leaderboard to the result array.
-9. Encodes the result to JSONP and sends it to the household
-10. Leaderboard should now appear on the client
+5. Retrieves the neighbourhood_id for the household requesting, for use in the retrieval of leaderboard
+6. Retrieves the leaderboard from the database
+7. Finds the index of the requesting household position in the leaderboard and adds it to the result array
+8. Removes household_id from the leaderboard array, as it isn't needed on the client
+9. Adds the leaderboard to the result array.
+10. Encodes the result to JSONP and sends it to the household
+11. Leaderboard should now appear on the client
 
 ## 3.5 retrieveHouseholdAchievements.php
 This script will retrieve all the achievements for the household. It takes the parameter "household_id". It returns the achievements name, description, id and if it has been achieved by the household. It goes through these steps:
