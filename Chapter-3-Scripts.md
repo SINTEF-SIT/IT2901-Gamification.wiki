@@ -47,7 +47,7 @@ This script will retrieve the leaderboards from the database. It takes the param
 10. Leaderboard should now appear on the client
 
 ## 3.5 retrieveHouseholdAchievements.php
-This script will retrieve the achievements for the household. It takes the parameter "household_id". It returns the achievements name, description, id and if it has been achieved by the household. It goes through these steps:
+This script will retrieve all the achievements for the household. It takes the parameter "household_id". It returns the achievements name, description, id and if it has been achieved by the household. It goes through these steps:
 
 1. Creates connection to the database
 2. Checks if parameter has been set and sets it
@@ -56,8 +56,26 @@ This script will retrieve the achievements for the household. It takes the param
 5. Achievements should now appear on the client
 
 ## 3.6 retrieveHouseholdRanks.php
+This script will retrieve all the ranks in the system and the households current progress on them. It takes the parameter "household_id". It returns the rank_id and percentage of progress. It goes through these steps:
 
+1. Creates connection to the database
+2. Checks if parameter has been set and sets it
+3. Retrieves the rank_id and percentage of progress from the database
+4. Encode the result to JSONP and sends it to the household
+5. Ranks should now appear on the client
 
 ## 3.7 updateHouseholdScores.php
+This script will update the households scores for the month. It takes the parameters "household_id" and the data on power throughput and such from the household. It goes through these steps:
+
+1. Creates connection to the database
+2. Checks if parameters have been set and sets them
+3. Sets up some variables for use in the script
+4. Retrieves the multipliers for the score types
+5. Calculates the scores based on the power throughput data and multipliers
+6. Does a check if the score type already exists for household in database
+7. Inserts it into the database if 6. isn't the case
+8. Updates the score in the database based on values calculated in 5.
+9. Does a check if a new rank has been obtained and updates it if one has been obtained
+10. Scores and rank should have been updated for this month
 
 ## 3.8 updateHouseholdAchievements.php
