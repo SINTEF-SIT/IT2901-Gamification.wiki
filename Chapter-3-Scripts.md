@@ -39,7 +39,7 @@ Those using a $_POST request has to be accessed this way or similar:
 `var url = "http://178.79.153.226/php/retrieveLeaderboards.php?callback=?&household_id=" + list.data.id + "&leaderboard_mode=timed&start_date=" + startString + "&end_date=" + endString;`
 
 ## 3.1 setupHousehold.php
-This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. For the household to be connected to the CoSSMunity, this script needs to be run once with the household information. It takes the parameters integer "household_id", string "neighbourhood", string "username" and string "email_hash". The script goes through these steps:
+This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. For the household to be connected to the CoSSMunity, this script needs to be run once with the household information. It takes the parameters integer "household_id", string "location" (is the neighbourhood identifier as of this version), string "username" and string "email_hash". The script goes through these steps:
 
 1. Creates connection to the database
 2. Checks if parameters are set and sets them
