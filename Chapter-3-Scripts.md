@@ -1,5 +1,8 @@
 # Chapter 3 - Scripts
-This chapter will explain what the scripts do and the steps the go through. They can all be called trough the URL [/var/www/html/php/scriptName.php?parameter1=parameter&parameter2=parameter](/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2)
+This chapter will explain what the scripts do and the steps the go through. They can all be called trough the URL [serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2](serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2)
+
+Example of an URL used before the project was deployed to the CoSSMic repository which doesn't exist anymore:
+[178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim](178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim)
 
 ## 3.1 setupHousehold.php
 This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. For the household to be connected to the CoSSMunity, this script needs to be run once with the household information. It takes the parameters integer "household_id", string "neighbourhood", string "username" and string "email_hash". The script goes through these steps:
