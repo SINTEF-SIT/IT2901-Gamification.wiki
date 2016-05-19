@@ -19,7 +19,7 @@ This script retrieves the data that will go into the widget. It takes the parame
 1. Creates connection to the database
 2. Checks if parameter has been set and sets it
 3. Retrieves the percentage and current rank_id for the household and puts it into the result array
-4. Retrieves the neighbourhood_id of the household for use to retrieve leaderboard
+4. Retrieves the neighbourhood of the household for use to retrieve leaderboard
 5. Retrieves the monthly leaderboard and puts it into the result array
 6. Encodes the result to JSONP and sends it to the household
 7. Widget information should now appear on the client
@@ -40,7 +40,7 @@ This script will retrieve the leaderboards from the database. It takes the param
 2. Checks if parameters have been set and sets them
 3. Checks which leaderboard_mode has been requested
 4. If timed, checks that time span has been set
-5. Retrieves the neighbourhood_id for the household requesting, for use in the retrieval of leaderboard
+5. Retrieves the neighbourhood for the household requesting, for use in the retrieval of leaderboard
 6. Retrieves the leaderboard from the database
 7. Finds the index of the requesting household position in the leaderboard and adds it to the result array
 8. Removes household_id from the leaderboard array, as it isn't needed on the client
