@@ -1,8 +1,42 @@
 # Chapter 3 - Scripts
-This chapter will explain what the scripts do and the steps the go through. They can all be called trough the URL [serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2](serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2)
+This chapter will explain what the scripts do and the steps the go through. Those using $_GET requests can be accessed trough the URL [serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2](serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2)
 
 Example of an URL used before the project was deployed to the CoSSMic repository which doesn't exist anymore:
 [178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim](178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim)
+
+Those using a $_POST request has to be accessed this way or similar:
+
+`$("#join-cossmunity-button").click(function() {`
+
+   `var data = {`
+       `household_id : 100, //list.data.id,`
+       `username     : list.data.username,`
+       `email_hash   : CryptoJS.MD5(list.data.gravatar).toString(),`
+       `location     : list.data.location`
+   `};`
+
+   `console.log(data);`
+
+   `$.ajax("http://178.79.153.226/php/setupHousehold.php", {`
+
+       `data: data,`
+       `dataType: "json",`
+       `method: "POST",`
+       `type: "POST",`
+       `success: function(data) {`
+           `alert("Success");`
+           `console.log("Success");`
+       `},`
+       `error: function(wtf, status, error) {`
+           `console.log(wtf);`
+           `console.log(status);`
+           `console.log(error);`
+       `}`
+   `});`
+
+`})`
+
+`var url = "http://178.79.153.226/php/retrieveLeaderboards.php?callback=?&household_id=" + list.data.id + "&leaderboard_mode=timed&start_date=" + startString + "&end_date=" + endString;`
 
 ## 3.1 setupHousehold.php
 This is the script that is used to set the household up in the household table and make sure all the connections between the tables are made. For the household to be connected to the CoSSMunity, this script needs to be run once with the household information. It takes the parameters integer "household_id", string "neighbourhood", string "username" and string "email_hash". The script goes through these steps:
@@ -15,6 +49,8 @@ This is the script that is used to set the household up in the household table a
 6. Retrieves all the ranks, then connects the household_id to the ranks, then sets the first rank as obtained
 7. Creates the scores for the household with 0 score so that they can be represented on leaderboards
 8. Household should now be set up correctly
+
+**NOTE:** The script does not have a graceful way of handling if a household_id is in the database already, and will return an HTTP response "500 Internal Server Error" in the case that the id is already in the database.
 
 ## 3.2 retrieveWidgetInformation.php
 This script retrieves the data that will go into the widget. It takes the parameter integer "household_id". It retrieves the percentage of progress of the household to the next rank, the id of the rank they are currently on and the leaderboard for the month they are in. It goes through these steps:
