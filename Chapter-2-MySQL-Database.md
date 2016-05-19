@@ -28,7 +28,7 @@ This page will show you how to set up the MySQL database and detail the contents
 ### 2.2.1 household Table
 The **household table** contains the information around the household. It contains these fields:
 * **household_id**, which is the same unique identifier in the CoSSMic system/database.
-* **neighbourhood_id**, which is the identifier of the neighbourhood in the CoSSMic system/database.
+* **neighbourhood**, which is the location input from the EmonCMS.
 * **username**, which is the same username from the CoSSMic system which appears as the households public identifier on leaderboards and such.
 * **email_hash**, which is the MD5 hash of the email which is used to fetch the households Gravatar image for the leaderboards.
 * **joined**, which is the date when the household joined the CoSSMunity. It is used to check for achievements pertaining how long a household has been part of the CoSSMunity.
