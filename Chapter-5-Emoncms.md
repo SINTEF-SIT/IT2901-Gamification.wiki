@@ -1,3 +1,7 @@
+#Chapter 5 - Emoncms 
+
+This chapter describes how to install the Emoncms web application on in a virtual environment. 
+
 The Emoncms program is made to run on Raspbian and thus it works on Debian. 
 It is a lightweight web application made to run full time on a Raspberry Pi. 
 We have only made minor adjustments to the Emoncms software, and are thus using the same installation procedure provided to us by SINTEF, running a Vagrant virtual machine powered by VirtualBox from Oracle.
@@ -5,7 +9,7 @@ Note that you can install the system on a Debian or Raspbian machine, real or vi
 For this tutorial we assume that you are using Ubuntu as the host operating system, but it should be possible to use any operating system that is supported by Vagrant as the host system. 
 In our development we used Mac OSX 10.11 and Ubuntu 16.04 LTS as the host operating system for the Vagrant virtual machine, in particular we have never tested our version of Emoncms on any version of Windows. 
 
-### Installation guide (Ubuntu 16.04 as host):
+## Installation guide (Ubuntu 16.04 as host):
 
 Lines starting with dollar signs like
 
