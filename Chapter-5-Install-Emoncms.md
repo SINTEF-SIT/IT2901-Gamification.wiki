@@ -14,7 +14,7 @@ Lines starting with dollar signs like
 are console commands to be typed in a terminal emulator. 
 
 First, make a directory and place all files from our Emoncms folder there. 
-In this guide we assume that the directory is located at ~/emoncms
+In this guide we assume that this directory is ~/emoncms
 
 ``($mkdir ~/emoncms)``
 
