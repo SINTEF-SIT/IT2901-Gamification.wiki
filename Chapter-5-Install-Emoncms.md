@@ -63,8 +63,6 @@ Inside the Vagrant VM type
 
 ``$sudo nano /var/www/emoncms/settings.php``
 
-This will open a window that looks like this:
-
 The $username variable should be set to emoncms not root (should be emoncms by default).
 and change the $password variable to the password set during setup. This password is stored in /vagrant/mysql-emoncms-pw.txt on the Vagrant virtual machine and can be viewed by typing 
 
