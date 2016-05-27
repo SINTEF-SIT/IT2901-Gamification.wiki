@@ -5,14 +5,21 @@ This page will show you how to set up the MySQL database and detail the contents
 1. First set up the server (see [**Chapter 1 - Server**](https://github.com/vegather/IT2901-Gamification/wiki/Setting-up-the-Server)).
 2. Then there are two ways you can set the server up either through MySQL Workbench or through importing the SQL script.
 
-### 2.1.1 Setting up through MySQL CREATE Script through phpMyAdmin
+### 2.1.1 Selecting desired MySQL CREATE Script
+The project has been developed with three different CREATE scripts.
+
+1. **CoSSMunity Empty.sql** is only the structure of the database, and does not contain any data, except for the tables.
+2. **CoSSMunity Bare Bones.sql** is both the structure of the database and the minimum of required data for the system to work properly. It contains dummy achievements, ranks and score types which can be used for this project.
+3. **CoSSMunity Dummy Data.sql** is both the structure of the database and test data used during this project. This contains dummy households with dummy values for each household in the different household_<insertTable> tables.
+
+### 2.1.2 Setting up through MySQL CREATE Script through phpMyAdmin
 1. Open phpMyAdmin through the IP or URL, depending on which you are using.
 2. Login with your user information.
 3. Click the **Import** button at the top of the page.
-4. Browse to the **CoSSMunity.sql** and leave the settings as default unless you want to make advanced changes. Then press the **Go** button.
+4. Browse to the **<ScriptName>.sql** and leave the settings as default unless you want to make advanced changes. Then press the **Go** button.
 5. The database should now be set up in phpMyAdmin.
 
-### 2.1.2 Setting up through MySQL Workbench
+### 2.1.3 Setting up through MySQL Workbench
 1. Open the CoSSMunity.mwb file in MySQL Workbench.
 2. Open the **Database** menu in the top of MySQL Workbench.
 3. Click **Forward Engineer** (**Ctrl+G** also opens it).
