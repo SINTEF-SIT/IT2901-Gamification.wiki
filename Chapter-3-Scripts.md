@@ -120,4 +120,12 @@ This script will update the households scores for the month. Currently the dates
 10. Scores and rank should have been updated for this month
 
 ## 3.8 updateHouseholdAchievements.php
-This script will update the households achievements. It takes the parameters integer "household_id" and the date joined from household, total score and scores between specific dates from household_scores and wish achievements that the household has not achieved from household_achievements. The system doesn't currently run the script because we didn't have time to make a Cron job. Total score calculation might also have to change if you're planning to calculate multiple times in one month, as it currently adds the different scores each time you run the script, without subtracting the earlier score for this month, that's stored in the database. It goes through these steps:
+This script will update the households achievements. It takes the parameters integer "household_id" and the date joined from household, total score and scores between specific dates from household_scores and wish achievements that the household has not achieved from household_achievements. The system doesn't currently run the script because we didn't have time to make a Cron job. To add new achievements you have to code new ones since we did not have time to make a interface to more easily make new ones. It goes through these steps:
+
+1. Creates connection to the database
+2. Checks if parameters have been set and sets them
+3. Sets up some variables for use in the script
+4. Retrieves list of achievements that the household has not achieved
+5. Retrieves when the household joined
+6. Retrieves the households total score
+7. Checks if the household has achieved any new achievements and updates the achievements if any are achieved
