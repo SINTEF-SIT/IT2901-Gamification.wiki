@@ -90,4 +90,4 @@ The **household_achievements** table contains the different achievements that a 
 ***
 
 ## 2.3 Enhanced Entity-Relationship Model
-![Enhanced Entity-Relationship Model](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/Wiki%20Resources/EER%20Model.png?token=AIZfcebvy2yTFChHwsQR9hbkBM1Ml8wxks5XQuGNwA%3D%3D)
+![Enhanced Entity-Relationship Model](https://github.com/vegather/IT2901-Gamification/blob/master/Wiki%20Resources/EER%20Model.png)
