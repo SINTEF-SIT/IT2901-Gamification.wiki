@@ -106,7 +106,7 @@ This script will retrieve all the ranks in the system and the households current
 5. Ranks should now appear on the client
 
 ## 3.7 updateHouseholdScores.php
-This script will update the households scores for the month. It takes the parameters integer "household_id" and the data on power throughput and such from the household. It goes through these steps:
+This script will update the households scores for the month. It takes the parameters integer "household_id" and the data on power throughput and such from the household. The system doesn't currently retrieve energy data as we didn't have time to make a Cron job nor test the script up against actual energy data. Total score calculation might also have to change if you're planning to calculate multiple times in one month, as it currently adds the different scores each time you run the script, without subtracting the earlier score for this month, that's stored in the database. It goes through these steps:
 
 1. Creates connection to the database
 2. Checks if parameters have been set and sets them
