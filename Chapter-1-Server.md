@@ -16,7 +16,7 @@ This guide describes how to setup the CoSSMic gamification server. It is assumed
 <ul>
       <li>myItem 1</li>
       <li>myItem 2</li>
-      <li style="list-style-type:none">
+      <li>
          <ul>
            <li>myItem 2a</li>
         </ul>
