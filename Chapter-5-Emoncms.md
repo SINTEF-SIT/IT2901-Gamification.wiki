@@ -4,7 +4,7 @@ Our system is based on an existing system called Emoncms, on their webpage https
 
 _“Emoncms is a powerful open-source web-app for processing, logging and visualising energy, temperature and other environmental data.”_
 
-This chapter describes how to install the Emoncms web application in a virtual environment. 
+This chapter describes how to install the Emoncms web application in a virtual environment. It also provides a list of all the files we've modified on the CoSSMic version of Emoncms.
 
 The Emoncms program is made to run on Raspbian and thus it works on Debian. 
 It is a lightweight web application made to run full time on a Raspberry Pi. 
@@ -95,3 +95,45 @@ Now reload the webpage and it should work.
 If it still does not work try another reload of the virtual machine machine. 
 
 For now the registration on the web site is only local and you can put in any valid email address and password. It will only be saved as a local hash. Since you likely don’t have any devices connected most of the application will not be very interesting to look at. The sensors and data gathering is outside of our scope for this project so we will not go into how to install those. 
+
+
+## Modifications
+Below is an exhaustive list of all the modifications we made to the emoncms repository. Both the files we modified, as well as the files we added.
+
+#### Files Modified
+
+- Modules/cossmiccontrol/Views/summary.php
+- Modules/cossmiccontrol/Views/ranking.php
+- Modules/user/profile/profile.php
+- Modules/cossmicranking/cossmicranking_menu.php
+
+#### Files added
+
+- Modules/gamification/Artwork/Achievements/achievement1.jpg
+- Modules/gamification/Artwork/Achievements/achievement2.jpg
+- Modules/gamification/Artwork/Achievements/achievement3.jpg
+- Modules/gamification/Artwork/Achievements/achievement4.jpg
+- Modules/gamification/Artwork/Achievements/achievement5.jpg
+- Modules/gamification/Artwork/Achievements/achievement6.jpg
+- Modules/gamification/Artwork/Achievements/achievement7.jpg
+- Modules/gamification/Artwork/Achievements/achievement8.jpg
+- Modules/gamification/Artwork/Achievements/achievement9.jpg
+- Modules/gamification/Artwork/Achievements/achievement10.jpg
+- Modules/gamification/Artwork/Achievements/achievement11.jpg
+- Modules/gamification/Artwork/Achievements/achievementIcons.jpg
+- Modules/gamification/Artwork/Rank/rank1.png
+- Modules/gamification/Artwork/Rank/rank2.png
+- Modules/gamification/Artwork/Rank/rank3.png
+- Modules/gamification/Artwork/Rank/rank4.png
+- Modules/gamification/Artwork/Rank/rank5.png
+- Modules/gamification/Artwork/Rank/rank6.png
+- Modules/gamification/gamification-config.js
+- Modules/gamification/Ranking/rank_progress.css
+- Modules/gamification/Ranking/rank_progress.js
+- Modules/gamification/Ranking/ranking.css
+- Modules/gamification/Ranking/ranking.js
+- Modules/gamification/Third-party/circle-progress.js
+- Modules/gamification/Third-party/LICENSE
+- Modules/gamification/Third-party/segmentedControl.css
+- Modules/gamification/Widget/widget.css
+- Modules/gamification/Widget/widget.js
