@@ -17,6 +17,7 @@ Currently the tips displayed on the widget are general tips that anyone could us
 
 ## Edge cases and error handling
 We haven't made sure we have it for all the cases and errors. 
+
 **Some suggestions:**
 - Join Cossmunity - remove the button if user is already a member of the CoSSMunity
 - If the user is not connected to the internet they will not be able to participate in any of the gamification aspects and there will be displayed error messages telling the user that they have no internet connection in place of the gamification panes. 
