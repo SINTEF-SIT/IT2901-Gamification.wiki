@@ -1,4 +1,3 @@
-# Chapter 1 - Server
 This guide describes how to setup the CoSSMic gamification server. It is assumed that the reader has prior knowledge with Linux, as well as basic server management. 
 ## How to set the server up
 <ol>
