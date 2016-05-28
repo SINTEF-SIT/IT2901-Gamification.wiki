@@ -22,7 +22,7 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 
 [**Chapter 5 - Emoncms**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-5-Emoncms)
 
-[**Chapter 6 - Move / Replace Server**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-1-Server-Setup)
+[**Chapter 6 - Move Server**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-6-Move--Server)
 
 ### Participants
 * Johansen, Bent Heier
