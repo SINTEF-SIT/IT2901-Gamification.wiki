@@ -20,7 +20,7 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 
 [**Chapter 4 - Scoring System**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-4---Scoring-System)
 
-[**Chapter 5 - MySQL Database**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-2-MySQL-Database)
+[**Chapter 5 - Emoncms**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-5-Emoncms)
 
 ### Participants
 * Johansen, Bent Heier
