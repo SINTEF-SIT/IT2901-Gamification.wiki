@@ -5,8 +5,8 @@ This guide describes how to setup the CoSSMic gamification server. It is assumed
 2. The next step is to add the files from our [php folder](https://github.com/vegather/IT2901-Gamification/tree/master/php) from the gamification repository to the /var/www folder on the linux server. This can be done through software like Filezilla, sftp, git, or any other means of transferring files. 
 3. The MySQL database can be managed through phpmyadmin (\<server-ip\>/phpmyadmin) or directly on the server by logging in through ssh, and using the `mysql` command line interface (CLI).
 4. There are three different scripts to set up the database
-..- Empty: aoeu
-..- Bare Bones: aoeu
+..1. Empty: aoeu
+..* Bare Bones: aoeu
 ..- Dummy Data: aoeu
 
 
