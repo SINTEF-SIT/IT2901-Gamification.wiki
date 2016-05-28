@@ -13,7 +13,6 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 
 ### Wiki Contents
 [**Chapter 1 - Server Setup**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-1-Server-Setup)
-
 [**Chapter 2 - MySQL Database**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-2-MySQL-Database)
 
 [**Chapter 3 - Scripts**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-3-Scripts)
