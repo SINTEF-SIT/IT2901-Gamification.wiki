@@ -1,4 +1,4 @@
-# Chapter 6 - Replace Server
+# Chapter 6 - Replacing the Server
 
 This document describes what is necessary to do to move or replace the gamification server. Before you do this, you should have already followed the steps described in [**Chapter 1 - Server Setup**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-1-Server-Setup), so you have a new server you can move to.
 
