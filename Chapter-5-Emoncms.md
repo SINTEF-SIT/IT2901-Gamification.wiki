@@ -4,7 +4,7 @@ Our system is based on an existing system called Emoncms, on their webpage https
 
 _“Emoncms is a powerful open-source web-app for processing, logging and visualising energy, temperature and other environmental data.”_
 
-This chapter describes how to install the Emoncms web application in a virtual environment. It also provides a list of all the files we've modified on the CoSSMic version of Emoncms.
+This chapter describes how to install the Emoncms web application in a virtual environment. It also provides a list of all the files we've modified from the CoSSMic version of Emoncms.
 
 The Emoncms program is made to run on Raspbian and thus it works on Debian. 
 It is a lightweight web application made to run full time on a Raspberry Pi. 
