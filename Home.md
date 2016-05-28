@@ -18,7 +18,7 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 
 [**Chapter 3 - Scripts**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-3-Scripts)
 
-[**Chapter 4 - MySQL Database**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-2-MySQL-Database)
+[**Chapter 4 - Scoring System**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-4---Scoring-System)
 
 [**Chapter 5 - MySQL Database**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-2-MySQL-Database)
 
