@@ -24,6 +24,8 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 
 [**Chapter 6 - Replacing the Server**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-6-Replacing-the--Server)
 
+[**Chapter 7 - Future Work**](https://github.com/vegather/IT2901-Gamification/wiki/Chapter-7-Future-work)
+
 ### Participants
 * Johansen, Bent Heier
 * Lindgren, Joakim Grønstad
