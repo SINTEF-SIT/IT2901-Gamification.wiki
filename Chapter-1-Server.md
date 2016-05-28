@@ -12,6 +12,6 @@ This guide describes how to setup the CoSSMic gamification server. It is assumed
       <li>`CoSSMunity Bare Bones.sql`: aoeu</li>
       <li>`CoSSMunity Dummy Data.sql`: aoeu</li>
     </ul>
-    These are all located in the [MySQL Database folder](https://github.com/vegather/IT2901-Gamification/tree/master/MySQL%20Database) of the gamification repository. The easiest way to set up the database with these scripts is through phpmyadmin. Go to \<server-ip\>/phpmyadmin. Log in with username `root` and password you used to set up mysql on the server. Click on the `Import` tab, and select the file you want to import. Finally, click `Go`.
+    These are all located in the [MySQL Database folder](https://github.com/vegather/IT2901-Gamification/tree/master/MySQLDatabase) of the gamification repository. The easiest way to set up the database with these scripts is through phpmyadmin. Go to \<server-ip\>/phpmyadmin. Log in with username `root` and password you used to set up mysql on the server. Click on the `Import` tab, and select the file you want to import. Finally, click `Go`.
   </li>
 </ol>
