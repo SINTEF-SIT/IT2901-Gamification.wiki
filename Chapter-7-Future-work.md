@@ -19,8 +19,8 @@ Currently the tips displayed on the widget are general tips that anyone could us
 We haven't made sure we have it for all the cases and errors. 
 
 **Some suggestions:**
-* - Join Cossmunity - remove the button if user is already a member of the CoSSMunity
-* - If the user is not connected to the internet they will not be able to participate in any of the gamification aspects and there will be displayed error messages telling the user that they have no internet connection in place of the gamification panes. 
+* Join Cossmunity - remove the button if user is already a member of the CoSSMunity
+* If the user is not connected to the internet they will not be able to participate in any of the gamification aspects and there will be displayed error messages telling the user that they have no internet connection in place of the gamification panes. 
 
 ##7.7 Interface for achievements
 Creating an interface for adding extra achievements will make it easier to implement new achievements as the users of the system begins to finish off the current achievements. But implementing this would not be an easy task because an achievement is something unique and is not easily implemented by information from a simple interface.
