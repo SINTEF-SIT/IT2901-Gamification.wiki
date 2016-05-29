@@ -1,5 +1,6 @@
 # Chapter 3 - Scripts
 This chapter will explain what the scripts do and the steps they go through. Those using $_GET requests can be accessed trough the URL [serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2](serverLocation/var/www/html/php/scriptName.php?parameter1=value1&parameter2=value2)
+Example: [http://178.79.153.226/php/updateHouseholdAchievements.php?household_id=0](http://178.79.153.226/php/updateHouseholdAchievements.php?household_id=0)
 
 Example of an URL used before the project was deployed to the CoSSMic repository which doesn't exist anymore:
 [178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim](178.79.153.226/php/setupHousehold.php?household_id=52&username=Anonymous&email_hash=iojdw729dsau2js&neighbourhood=Trondheim)
