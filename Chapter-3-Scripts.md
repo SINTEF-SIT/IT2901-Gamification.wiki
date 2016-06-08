@@ -123,6 +123,8 @@ This script will update the households scores for the month. Currently the dates
 9. Does a check if a new rank has been obtained and updates it if one has been obtained
 10. Scores and rank should have been updated for this month
 
+**Note: Might require proper testing with actual household consumption data as we didn't have time to test with that.**
+
 ## 3.8 updateHouseholdAchievements.php
 This script will update the households achievements. It takes the parameters integer "household_id". The information the script retrieves from the database are, date joined from household, total score and scores between specific dates from household_scores and which achievements that the household has not achieved from household_achievements. The system doesn't currently run the script because we didn't have time to make a Cron job. To add a new achievement you have to write code for it and also add it in the database. The script goes through these steps:
 
