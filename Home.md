@@ -35,6 +35,11 @@ This implementation is based around Javascript, HTML and CSS clientside, while w
 * Theriault, Vegard Solheim
 * Vilarinho, Thomas
 
+### Architecture of the system
+Here is the architecture of the CoSSMunity part of the system
+
+![CoSSMunity architecture](https://raw.githubusercontent.com/vegather/IT2901-Gamification/master/Wiki%20Resources/CoSSMic%20Architecture.png)
+
 ***
 
 ## License
